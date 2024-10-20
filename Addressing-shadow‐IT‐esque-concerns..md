@@ -11,10 +11,17 @@ Some examples of potentially concerning extensions:
 * Productivity tools
 * Password managers (BESIDES corporate)
 
-Many of these extensions require far more permissions than they actually need, and will track user actions as well. For example, users will be tracked by coupon extensions - these users may be served phony ads that relate to their tracked interests across a multitude of websites, introducing the potential for malware, scams, and phishing. Productivity tools that hook into the session for ease of use may collect user information, information on the webpage, and track user activity. Information that is collected by the third party that manages and collects data to monetize their extension may be exposed, releasing sensitive data that would normally be protected otherwise. Most users see these extensions as a benefit to their experience on the job, improving their productivity quality of work. However, these extensions are most likely not audited, properly assessed for their risk, or approved by appropriate parties.
+Many of these extensions require far more permissions than they actually need, and will track user actions as well. For example, users will be tracked by coupon extensions - these users may be served phony ads that relate to their tracked interests across a multitude of websites, introducing the potential for malware, scams, and phishing. Productivity tools that hook into the session for ease of use may collect user information, information on the webpage, and track user activity. Information that is collected by the third party that manages and collects data to monetize their extension may be exposed, releasing sensitive data that would normally be protected otherwise. Most users see these extensions as a benefit to their experience on the job, improving their productivity quality of work. However, these extensions are most likely not audited, properly assessed for their risk, or approved by appropriate parties. 
+
+So, instead of creating a restrictive whitelist and annoying every user, what does the process look like to properly consider security, while 
 
 ### How to gain visibility
 
+Cyber security professionals can use a handful of tools to gather the various extensions in use from their entire userbase, extensions are saved locally on user devices:
+
+* XDR response scripts - built in response functionality can gather directory infomation
+* Powershell - will need proper permissions 
+* Python scripts - will usually wrap a powershell session, but makes parsing and storing information a bit easier.
 
 ### How to automatically gather information about extensions
 
