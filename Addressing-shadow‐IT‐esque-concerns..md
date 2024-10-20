@@ -1,7 +1,7 @@
 # Part 1: Chrome Extension lookups
 
 ### Concerns for chrome extensions
-A legitimate concern for security professionals is the concept of shadow-IT. More or less, shadow-IT refers to infrastructure or services that are provisioned by people or groups in an organization outside of IT, in order to bypass limitations or restrictions. While browser extensions are not considered 'shadow-IT' by nearly all considerations, they are similar in nature; users will install browser extensions to circumvent restrictions - oftentimes using extensions that interact with their browser session, or reaching out to third party services. As such, they can still pose as a problem in organizations who seek to limit data leakage, ensure secure endpoints, and enforce acceptable use.
+A legitimate concern for security professionals is the concept of shadow-IT. More or less, shadow-IT refers to infrastructure or services that are provisioned by people or groups in an organization outside of IT, in order to bypass limitations or restrictions. While browser extensions are not considered 'shadow-IT' by nearly all considerations, they are similar in nature; users will install browser extensions to circumvent restrictions or extend functionality - oftentimes using extensions that interact with their browser session, or reaching out to third party services. As such, they can still pose as a problem in organizations who seek to limit data leakage, ensure secure endpoints, and enforce acceptable use.
 
 Some examples of potentially concerning extensions:
 
