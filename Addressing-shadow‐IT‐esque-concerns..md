@@ -25,6 +25,7 @@ Cyber security professionals can use a handful of tools to gather the various ex
 
 ### How to automatically gather information about extensions
 
+While you _can_ gather information from the google web store automatically, it is technically against their terms of service (and robots: https://chrome.google.com/robots.txt). However, their terms of service implicates this under the 'Don’t abuse our services' section. If you automate the extraction in a time that it would reasonably take for someone to search for an extension, ctrl+C & ctrl+v the description and name, then you are _probably_ in the clear. As I am running and testing my scripts one at a time and not in excess, I am not automating anything. However, I will add a sleep function when I need to gather 
 
 ### Maintaining a database of extensions
 
