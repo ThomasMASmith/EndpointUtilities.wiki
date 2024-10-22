@@ -17,9 +17,9 @@ So, instead of creating a restrictive whitelist and annoying every user, what do
 
 ### How to gain visibility
 
-Cyber security professionals can use a handful of tools to gather the various extensions in use from their entire userbase, extensions are saved locally on user devices:
+Cyber security professionals can use a handful of tools to gather the various extensions in use from their entire user-base; extensions are saved locally on user devices:
 
-* XDR response scripts - built in response functionality can gather directory infomation
+* XDR response scripts - built in lives response functionality can gather directory information
 * Powershell - will need proper permissions 
 * Python scripts - will usually wrap a powershell session, but makes parsing and storing information a bit easier.
 
