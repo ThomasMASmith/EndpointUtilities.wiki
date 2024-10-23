@@ -13,7 +13,7 @@ Some examples of potentially concerning extensions:
 
 Many of these extensions require far more permissions than they actually need, and will track user actions as well. For example, users will be tracked by coupon extensions - these users may be served phony ads that relate to their tracked interests across a multitude of websites, introducing the potential for malware, scams, and phishing. Productivity tools that hook into the session for ease of use may collect user information, information on the webpage, and track user activity. Information that is collected by the third party that manages and collects data to monetize their extension may be exposed, releasing sensitive data that would normally be protected otherwise. Most users see these extensions as a benefit to their experience on the job, improving their productivity and quality of work. However, these extensions are most likely not audited, properly assessed for their risk, or approved by appropriate parties. 
 
-So, instead of creating a restrictive whitelist and annoying every user, what does the process look like to properly consider security, while 
+So, instead of creating a restrictive whitelist and annoying every user, what does the process look like to properly consider security, while not impeding legitimate work? 
 
 ### How to gain visibility
 
