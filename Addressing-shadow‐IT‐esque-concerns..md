@@ -25,7 +25,7 @@ Cyber security professionals can use a handful of tools to gather the various ex
 
 The high-level steps in your script should look vaguely like this:
 - Determine the user base (EDR host groups/users in a domain)
-- Navigate to the extensions directory (usual location forChrome on Windows: C:\Users\<user>\AppData\Local\Google\Chrome\User Data\Default\Extensions)
+- Navigate to the extensions directory (usual location for Chrome on Windows: C:\Users\<user>\AppData\Local\Google\Chrome\User Data\Default\Extensions)
 - Retrieve the names of the folders (folder names are the unique ID for chrome extensions)
 - Export data, continued and integrated use should utilize a database of sorts
 
